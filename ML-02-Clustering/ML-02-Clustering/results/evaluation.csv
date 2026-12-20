@@ -1,0 +1,4 @@
+model,n_clusters,silhouette,davies_bouldin,calinski_harabasz,ARI,NMI,purity,baseline_purity
+MIT-BIH k=5 vs N/S/V/F/Q,5,0.2274,1.5132,878.3346,0.1643,0.2233,0.442,0.2
+MIT-BIH k=2 vs normal/abnormal,2,0.2145,1.874,956.742,0.0051,0.0737,0.8,0.8
+PTB k=2 vs normal/abnormal,2,0.2896,1.593,1144.9487,0.0611,0.0647,0.6238,0.5

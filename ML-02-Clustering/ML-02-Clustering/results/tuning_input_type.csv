@@ -1,0 +1,4 @@
+input,inertia,n_iter,time_sec,silhouette,ARI_5class,NMI_5class,purity_5class,ARI_abnormal,purity_abnormal
+21 features (standard),44694.3099,23,0.0303,0.2274,0.1643,0.2233,0.442,-0.0063,0.8
+raw waveform 187 pts,14098.8774,14,0.3584,0.1889,0.2149,0.2631,0.495,-0.0172,0.8
+raw waveform + PCA 10,9442.1245,12,0.0203,0.2499,0.2111,0.2575,0.4855,-0.0138,0.8

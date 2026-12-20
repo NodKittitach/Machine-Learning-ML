@@ -1,0 +1,6 @@
+# raw Kaggle csv files are too large for GitHub (mitbih_train.csv = 411 MB)
+ECG-Dataset/*.csv
+ECG-Dataset/*.zip
+.venv/
+__pycache__/
+*.pyc
